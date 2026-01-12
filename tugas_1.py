@@ -1,0 +1,7 @@
+print("Nama          : Wahyu Farras Satya Mahardika")
+print("Kelas         : XI RPL")
+print("No absen      : 42")
+print("Alamat        : Permata Candiloka Blok P5 No 25")
+print("Asal Sekolah  : SMK ANTARTIKA")
+print("Tempat Lahir  : Candi Sidoarjo")
+print("tanggal lahir : 05 04 2008")
